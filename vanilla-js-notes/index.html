@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Яндекс Заметки</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <h1><span>Я</span><span>ндекс Заметки</span></h1>
+            <div class="notes-count">Всего заметок: 
+                <span id="notesCount">0</span>
+            </div>
+        </header>
+
+        <main class="main">
+            <div class="notes-form">
+                <input
+                    type="text"
+                    id="noteTitle"
+                    placeholder="Заголовок заметки"
+                    class="input-field"
+                >
+                <textarea
+                    id="noteContent"
+                    placeholder="Содержание заметки"
+                    class="input-field"
+                ></textarea>
+                <input
+                    type="text"
+                    id="noteTags"
+                    placeholder="Теги (через запятую)"
+                    class="input-field"
+                >
+                <button id="addNoteBtn" class="button button-primary">Добавить заметку</button>
+            </div>
+
+            <div class="notes-filters">
+                <input
+                    type="text"
+                    id="searchInput"
+                    placeholder="Поиск заметок..."
+                    class="input-field"
+                >
+                <div id="tagsFilter" class="tags-container">
+                    <!--Tags will be added here dynamically -->
+                </div>
+            </div>
+
+            <div id="notesList" class="notes-list">
+                <!-- Notes will be added here dynamically -->
+            </div>
+        </main>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

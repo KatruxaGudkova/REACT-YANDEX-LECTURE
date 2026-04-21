@@ -1,0 +1,239 @@
+/* ===== Reset & Base ===== */
+*, *::before, *::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'YS Text', 'Helvetica Neue', Arial, sans-serif;
+    background-color: #f5f5f5;
+    color: #1a1a1a;
+    min-height: 100vh;
+    font-size: 14px;
+}
+
+/* ===== Container ===== */
+.container {
+    max-width: 960px;
+    margin: 0 auto;
+    padding: 32px 20px;
+}
+
+/* ===== Header ===== */
+.header {
+    margin-bottom: 28px;
+}
+
+.header h1 {
+    font-size: 28px;
+    font-weight: 700;
+    line-height: 1.2;
+    margin-bottom: 4px;
+}
+
+.header h1 span:first-child {
+    color: #fc3f1d; /* Yandex red */
+}
+
+.header h1 span:last-child {
+    color: #1a1a1a;
+}
+
+.notes-count {
+    font-size: 13px;
+    color: #888;
+    margin-top: 4px;
+}
+
+/* ===== Form Card ===== */
+.notes-form {
+    background: #ffffff;
+    border-radius: 16px;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-bottom: 20px;
+    box-shadow: 0 1px 4px rgba(0,0,0,0.06);
+}
+
+/* ===== Input Fields ===== */
+.input-field {
+    width: 100%;
+    border: 1.5px solid #e5e5e5;
+    border-radius: 10px;
+    padding: 11px 14px;
+    font-size: 14px;
+    font-family: inherit;
+    color: #1a1a1a;
+    background: #fff;
+    outline: none;
+    transition: border-color 0.18s;
+    resize: none;
+}
+
+.input-field::placeholder {
+    color: #b0b0b0;
+}
+
+.input-field:focus {
+    border-color: #5b8dee;
+}
+
+textarea.input-field {
+    min-height: 90px;
+    resize: vertical;
+}
+
+/* ===== Button ===== */
+.button {
+    width: 100%;
+    padding: 13px;
+    border: none;
+    border-radius: 10px;
+    font-size: 15px;
+    font-weight: 600;
+    font-family: inherit;
+    cursor: pointer;
+    transition: background 0.18s, transform 0.1s;
+}
+
+.button-primary {
+    background: #2f6de1;
+    color: #ffffff;
+}
+
+.button-primary:hover {
+    background: #2560cc;
+}
+
+.button-primary:active {
+    transform: scale(0.99);
+    background: #1e52b8;
+}
+
+/* ===== Filters Section ===== */
+.notes-filters {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-bottom: 20px;
+}
+
+/* ===== Tags Container ===== */
+.tags-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+/* ===== Tag ===== */
+.tag {
+    display: inline-block;
+    background: #fdd835;
+    color: #1a1a1a;
+    font-size: 12px;
+    font-weight: 600;
+    padding: 4px 12px;
+    border-radius: 20px;
+    cursor: pointer;
+    user-select: none;
+    transition: background 0.15s, transform 0.1s;
+}
+
+.tag:hover {
+    background: #f9c900;
+    transform: translateY(-1px);
+}
+
+.tag-active {
+    background: #fc3f1d;
+    color: #fff;
+}
+
+.tag-active:hover {
+    background: #e53519;
+}
+
+/* ===== Notes List ===== */
+.notes-list {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+/* ===== Note Card ===== */
+.note {
+    background: #ffffff;
+    border-radius: 14px;
+    padding: 18px 20px 14px;
+    box-shadow: 0 1px 4px rgba(0,0,0,0.06);
+    transition: box-shadow 0.18s;
+}
+
+.note:hover {
+    box-shadow: 0 4px 16px rgba(0,0,0,0.09);
+}
+
+/* ===== Note Header ===== */
+.note-header {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 12px;
+    margin-bottom: 8px;
+}
+
+.note-title {
+    font-size: 15px;
+    font-weight: 700;
+    color: #1a1a1a;
+    line-height: 1.4;
+}
+
+/* ===== Delete Button ===== */
+.note-delete {
+    flex-shrink: 0;
+    background: none;
+    border: none;
+    cursor: pointer;
+    padding: 2px;
+    color: #c0c0c0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: color 0.15s;
+    border-radius: 6px;
+}
+
+.note-delete:hover {
+    color: #fc3f1d;
+}
+
+.note-delete svg {
+    width: 18px;
+    height: 18px;
+}
+
+/* ===== Note Content ===== */
+.note-content {
+    font-size: 13px;
+    color: #444;
+    line-height: 1.6;
+    margin-bottom: 12px;
+    white-space: pre-wrap;
+    word-break: break-word;
+}
+
+/* ===== Note Tags ===== */
+.note-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+}
+
+.note-tags .tag {
+    font-size: 11px;
+    padding: 3px 10px;
+}
